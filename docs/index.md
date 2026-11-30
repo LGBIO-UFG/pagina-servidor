@@ -8,7 +8,7 @@ Bem-vindo(a) à Central do Servidor do LGBio! Este portal foi desenvolvido para 
 
 <div class="grid cards" markdown>
 
--   :material-text-box-edit-outline:{ .lg .middle } __Cadastro__
+-   :material-account-key-outline:{ .lg .middle } __Cadastro__
 
     ---
 
@@ -16,29 +16,13 @@ Bem-vindo(a) à Central do Servidor do LGBio! Este portal foi desenvolvido para 
 
     :material-hand-pointing-right: [<u>Acessar</u>](https://docs.google.com/forms/d/e/1FAIpQLSdaC-oZL2wf-Owz-EoLO1Wd2pPqDMe_FmZmfysz5CVPsEcLJQ/viewform?usp=header){ target="_blank" rel="noopener"}
 
--   :material-text-box-edit-outline:{ .lg .middle } __Recadastro__
+-   :material-account-convert-outline:{ .lg .middle } __Recadastro__
 
     ---
 
     Formulário para recadastro de usuários ativos. 
 
     :material-hand-pointing-right: [<u>Acessar</u>](https://docs.google.com/forms/d/e/1FAIpQLSeZxk0WP0mR7gRM2IbDLFBFelFPWnYIxfsUsHgtQJLfUeygTQ/viewform?usp=dialog){ target="_blank" rel="noopener"}
-
--   :material-text-box-edit-outline:{ .lg .middle } __Instalação de Programas__
-
-    ---
-
-    Formulário para solicitação de instalação de novos programas. 
-
-    :material-hand-pointing-right: [<u>Acessar</u>](https://docs.google.com/forms/d/e/1FAIpQLSfZ5zsl_E3vpWx2ful0X4_U46UMaTYbuObP8NPsoOYto2CPVA/viewform?usp=dialog){ target="_blank" rel="noopener"}
-
--   :material-text-box-edit-outline:{ .lg .middle } __Criação de Bancos de Dados__
-
-    ---
-
-    Formulário para solicitação de download ou criação de bancos de dados públicos.
-    
-    :material-hand-pointing-right: [<u>Acessar</u>](https://docs.google.com/forms/d/e/1FAIpQLSfQYC5F2ncerhxp2n8aAtJei2KxS7Jf5iSQsgDsJxbbWRm0-A/viewform?usp=dialog){ target="_blank" rel="noopener"}
 
 -   :material-shield-check:{.lg .middle } __Boas Práticas__
 
@@ -64,13 +48,21 @@ Bem-vindo(a) à Central do Servidor do LGBio! Este portal foi desenvolvido para 
 
     :material-hand-pointing-right: [<u>Acessar</u>](index_manual.md)
 
--   :material-package-variant:{.lg .middle } __Softwares__
+-   :material-package-variant:{.lg .middle } __Programas__
 
     ---
 
     Lista de programas e pacotes disponíveis para utilização dos usuários. 
 
     :material-hand-pointing-right: [<u>Acessar</u>](index_softwares.md)
+
+-   :material-package-variant-plus:{ .lg .middle } __Instalação de Programas__
+
+    ---
+
+    Formulário para solicitação de instalação de novos programas. 
+
+    :material-hand-pointing-right: [<u>Acessar</u>](https://docs.google.com/forms/d/e/1FAIpQLSfZ5zsl_E3vpWx2ful0X4_U46UMaTYbuObP8NPsoOYto2CPVA/viewform?usp=dialog){ target="_blank" rel="noopener"}
 
 -   :material-database:{.lg .middle } __Bancos de Dados__
 
@@ -79,6 +71,14 @@ Bem-vindo(a) à Central do Servidor do LGBio! Este portal foi desenvolvido para 
     Lista de bancos de dados disponíveis para utilização dos usuários. 
 
     :material-hand-pointing-right: [<u>Acessar</u>](index_bancos_de_dados.md)
+
+-   :material-database-plus:{ .lg .middle } __Criação de Bancos de Dados__
+
+    ---
+
+    Formulário para solicitação de download ou criação de bancos de dados públicos.
+    
+    :material-hand-pointing-right: [<u>Acessar</u>](https://docs.google.com/forms/d/e/1FAIpQLSfQYC5F2ncerhxp2n8aAtJei2KxS7Jf5iSQsgDsJxbbWRm0-A/viewform?usp=dialog){ target="_blank" rel="noopener"}
 
 </div>
 
