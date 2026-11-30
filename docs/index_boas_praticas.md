@@ -9,7 +9,7 @@ _Última atualização em: 23/11/2026, por Jomal Filho_
 !!! danger "Atenção"
     O Servidor LGBio/UFG destina-se exclusivamente a **atividades acadêmicas e de pesquisa**. Seu uso para fins comerciais particulares ou pessoais, sem relação com as atividades institucionais, não é permitido.
 
-__1) Senhas__
+__:material-numeric-1-circle: Senhas__
 
 - Use senhas fortes e únicas, utilizando uma combinação de letras maiúsculas e minúsculas, números e caracteres especiais.
 - Não compartilhe suas senhas com ninguém, mesmo que seja outro colega de trabalho.
@@ -18,7 +18,7 @@ __1) Senhas__
 
 <br>
 
-__2) Uso das threads e da memória__
+__:material-numeric-2-circle: Uso das threads e da memória__
 
 - Sempre verifique o estado de uso do servidor. Se perceber que o servidor está usando o *swap*, por exemplo, não executar novas tarefas e reportar a equipe de administração.
 
@@ -32,7 +32,7 @@ __2) Uso das threads e da memória__
 
 <br>
 
-__3) Remoção de arquivos que não estão mais em uso__ 
+__:material-numeric-3-circle: Remoção de arquivos que não estão mais em uso__ 
 
 - O servidor não deve ser utilizado como backup de dados, portanto, armazene os arquivos somente pelo tempo necessário para analisá-los e posteriormente os exclua.
 - Mantenha cópias de segurança de dados importantes e scripts em locais de armazenamento apropriados, **fora do servidor**. Como não há backup automático dos arquivos pessoais armazenados no servidor, **cada usuário é responsável por manter cópias de seus dados** e prevenir possíveis perdas.
@@ -42,7 +42,7 @@ __3) Remoção de arquivos que não estão mais em uso__
 
 <br>
 
-__4) Agradecimentos em trabalhos__
+__:material-numeric-4-circle: Agradecimentos em trabalhos__
 
 - O servidor é um recurso importante para o desenvolvimento do seu trabalho e deve ser devidamente reconhecido. Utilize a seguinte declaração em seus trabalhos: *“This work was supported by the National Institute of Science and Technology (INCT) in Ecology, Evolution, and Biodiversity Conservation, funded by CNPq (grant 409197/2024-6) and FAPEG (grant 201810267000023), linked to the Laboratory of Genetics & Biodiversity (LGBio).*”*.*
 - Ao publicar um artigo que utilizou o servidor, envie uma cópia do mesmo para a equipe de administração do servidor. Isso ajudará a controlar o uso do servidor e a demonstrar a importância do recurso para a pesquisa acadêmica.
