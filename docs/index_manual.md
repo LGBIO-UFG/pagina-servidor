@@ -17,11 +17,15 @@ Não há interface visual no servidor, portanto, devemos digitar detalhadamente 
 **:material-arrow-right-circle: Ambiente**
 
 <div class="texto-justificado" markdown="1">
-O ambiente no servidor é composto por **pastas, arquivos e programas**. A interação com esses elementos é feita através da escrita de um comando seguido pela tecla “Enter” para a confirmação. 
+O ambiente no servidor é composto por **pastas, arquivos e programas**. A interação com esses elementos é feita através da escrita de um comando, após o caracter `$`, seguido pela tecla “Enter” para a confirmação. 
 </div>
 
 <p align="center">
     <img src="assets/images/ambiente.png" alt="ambiente" width="500">
+</p>
+
+<p style="text-align: center; font-size: 1.0em; color: var(--md-default-fg-color--light);">
+<b>Figura 1</b> - Exemplo do uso do comando "ls" no terminal. Note que o "$" indica o início da linha de comando, sinalizando que o terminal está pronto para receber instruções.
 </p>
 
 **:material-arrow-right-circle: Dicas**
@@ -82,25 +86,25 @@ Alguns sinais representam determinadas funcionalidades no ambiente do servidor:
             <img src="assets/images/ls-r.png" alt="ls-r" width="400">
         </p>
 
-        - `-t`: Lista os arquivos em ordem de data de modificação.
-        <p align="left">
-            <img src="assets/images/ls-t.png" alt="ls-t" width="400">
-        </p>
-
-        - `-S`: Lista os arquivos em ordem de tamanho.
-        <p align="left">
-            <img src="assets/images/ls-S.png" alt="ls-S" width="400">
-        </p>
-
         - `-lh`: Exibe os tamanhos dos arquivos em um formato mais amigável ao usuário.
         <p align="left">
             <img src="assets/images/ls-lh.png" alt="ls-lh" width="500">
         </p>
 
+        - `-t`: Lista os arquivos em ordem de data de modificação.
+        ```bash
+        testtemp@lgbio-ProLiant-DL580-Gen10:~/test$ ls -t
+        ```
+
+        - `-S`: Lista os arquivos em ordem de tamanho.
+        ```bash
+        testtemp@lgbio-ProLiant-DL580-Gen10:~/test$ ls -S
+        ```
+
         - `-d`: Lista apenas diretórios.
-        <p align="left">
-            <img src="assets/images/ls-d.png" alt="ls-d" width="500">
-        </p>
+        ```bash
+        testtemp@lgbio-ProLiant-DL580-Gen10:~/test$ ls -d
+        ```
 
 ??? tip "pwd"
     ```bash
@@ -211,24 +215,20 @@ Alguns sinais representam determinadas funcionalidades no ambiente do servidor:
     No comando acima estamos copiando o arquivo *test.tmp* da pasta atual (*test*) para a pasta *test2*.
 
     ??? tip "Opções"
+        Abaixo, estamos copiando o arquivo *test.tmp*, localizado na pasta anterior, para a pasta *test3* localizada dois níveis acima na hierarquia.
         <p align="left">
             <img src="assets/images/cp-2.png" alt="cp-2" width="600">
         </p>
-        Aqui estamos copiando o arquivo *test.tmp*, localizado na pasta anterior, para a pasta *test3* localizada dois níveis acima na hierarquia.
 
-        <p align="left">
-            <img src="assets/images/cp-3.png" alt="cp-3" width="600">
-        </p>
         Para copiar diretórios (pastas), é necessário utilizar o argumento `-r` (*recursively copy*) após o comando `cp`.
+        <p align="left">
+            <img src="assets/images/cp-r.png" alt="cp-r" width="400">
+        </p>
 
 ??? tip "mv"
     ```bash
     testtemp@lgbio-ProLiant-DL580-Gen10:~/test$ mv <caminho_e_arquivo_desejado> <pasta_destino>
     ```    
-
-    <p align="left">
-        <img src="assets/images/mv.png" alt="mv" width="600">
-    </p>
 
     ??? tip "Dica"
         O comando  `mv` também pode ser utilizado para renomear arquivos e diretórios:
@@ -237,39 +237,26 @@ Alguns sinais representam determinadas funcionalidades no ambiente do servidor:
         ```
 
         <p align="left">
-            <img src="assets/images/mv-2.png" alt="mv-2" width="600">
+            <img src="assets/images/mv.png" alt="mv" width="400">
         </p>
 
 ??? tip "rm"
-    ??? danger "ATENÇÃO"
+    !!! danger "ATENÇÃO"
         Tenha **MUITO CUIDADO** ao utilizar o comando `rm`, pois os arquivos são **irrecuperáveis**. Uma vez deletados, não será possível refazer a ação. **SEMPRE REVISE** o caminho e o nome do arquivo que deseja remover. 
     
     ```bash
     testtemp@lgbio-ProLiant-DL580-Gen10:~/test$ rm <caminho_e_arquivo_desejado>
     ```   
 
-    <p align="left">
-        <img src="assets/images/rm.png" alt="rm" width="600">
-    </p>
-
 ??? tip "mkdir"
     ```bash
     testtemp@lgbio-ProLiant-DL580-Gen10:~/test$ mkdir <nome_da_nova_pasta>
     ```
 
-    <p align="left">
-        <img src="assets/images/mkdir.png" alt="mkdir" width="600">
-    </p>
-
 ??? tip "rmdir"
     ```bash
     testtemp@lgbio-ProLiant-DL580-Gen10:~/test$ rmdir <nome_da_pasta_desejada>
     ```
-
-    <p align="left">
-        <img src="assets/images/rmdir.png" alt="rmdir" width="600">
-    </p>
-
 
 **:material-arrow-right-circle: Mais material!!**
 
