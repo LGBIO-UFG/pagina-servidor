@@ -6,6 +6,14 @@ _Última atualização em: 30/11/2026, por Jomal Filho_
 
 ---
 
+!!! abstract inline end "Mapa do Manual"
+    [<u>Ambiente</u>](#ambiente)  
+    [<u>Dicas</u>](#dicas)  
+    [<u>Principais comandos</u>](#comandos)  
+    [<u>Exemplos de uso</u>](#exemplos)  
+    [<u>Transferência de arquivos</u>](index_transferencia_arquivos.md)  
+    [<u>Mais material</u>](index_transferencia_arquivos.md#mais)
+
 <div class="texto-justificado" markdown="1">
 Este manual contém alguns comandos utilizados no terminal e dicas para auxiliá-lo na sua jornada durante o uso do Servidor. Sinta-se à vontade para nos enviar sugestões e dúvidas, para que possamos melhorar ainda mais a nossa comunicação.
 </div>
@@ -13,6 +21,8 @@ Este manual contém alguns comandos utilizados no terminal e dicas para auxiliá
 ## __Navegação pelo Servidor: Introdução, dicas e principais comandos__
 
 Não há interface visual no servidor, portanto, devemos digitar detalhadamente todos os processos que desejamos executar.
+
+<span id="ambiente"></span>
 
 **:material-arrow-right-circle: Ambiente**
 
@@ -24,9 +34,11 @@ O ambiente no servidor é composto por **pastas, arquivos e programas**. A inter
     <img src="assets/images/ambiente.png" alt="ambiente" width="500">
 </p>
 
-<p style="text-align: center; font-size: 1.0em; color: var(--md-default-fg-color--light);">
+<p style="text-align: center; font-size: 0.9em; color: var(--md-default-fg-color--light);">
 <b>Figura 1</b> - Exemplo do uso do comando "ls" no terminal. Note que o "$" indica o início da linha de comando, sinalizando que o terminal está pronto para receber instruções.
 </p>
+
+<span id="dicas"></span>
 
 **:material-arrow-right-circle: Dicas**
 
@@ -41,6 +53,8 @@ Alguns sinais representam determinadas funcionalidades no ambiente do servidor:
 | `|` | Indica que o resultado da atual linha de comando será utilizado no próximo comando |
 | `>` | Indica que o resultado de um comando será escrito em um arquivo |
 | `<` | Indica que o elemento escrito posteriormente será usado como argumento |
+
+<span id="comandos"></span>
 
 **:material-arrow-right-circle: Principais comandos**
 
@@ -60,6 +74,8 @@ Alguns sinais representam determinadas funcionalidades no ambiente do servidor:
 | `rm` | Remove um arquivo ou diretório. |
 | `mkdir` | Cria um novo diretório. |
 | `rmdir` |  Remove um diretório vazio |
+
+<span id="exemplos"></span>
 
 **:material-arrow-right-circle: Exemplos de uso**
 
@@ -200,7 +216,7 @@ Alguns sinais representam determinadas funcionalidades no ambiente do servidor:
 
     Na tela do nano possuímos diversas opções e podemos navegar no texto usando as setas direcionais:
     ??? tip "Opções"
-        <p align="center">
+    <p align="center">
         <img src="assets/images/nano-setas.png" alt="nano-setas" width="700">
     </p>
 
@@ -258,13 +274,7 @@ Alguns sinais representam determinadas funcionalidades no ambiente do servidor:
     testtemp@lgbio-ProLiant-DL580-Gen10:~/test$ rmdir <nome_da_pasta_desejada>
     ```
 
-**:material-arrow-right-circle: Mais material!!**
-
-<div class="texto-justificado" markdown="1">
-
-Além de encontrar pela internet diversos outros comandos e dicas úteis para o dia a dia no terminal, nós também disponibilizamos um tutorial completo de Bash/Linux para Bioinformática através da página do [<u>Programa de Formação em Bioinformática (PRO-BIOINFO)</u>](https://lgbio-ufg.github.io/PRO-BIOINFO/cursos/index.html){ target="_blank" rel="noopener"}. Lá você também encontra outros cursos completos de Bioinformática. Aproveite!
-
-</div>
+:material-chevron-double-right: [<u>Seguir para Transferência de Arquivos</u>](index_transferencia_arquivos.md)
 
 <p align="right">
     <img src="assets/images/eecbio_menor.png" alt="INCT EECBio" width="150">
