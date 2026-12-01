@@ -20,12 +20,15 @@ __:material-numeric-1-circle: Senhas__
 
 __:material-numeric-2-circle: Uso das threads e da memória__
 
+<div class="texto-justificado" markdown="1">
 - Sempre verifique o estado de uso do servidor. Se perceber que o servidor está usando o *swap*, por exemplo, não executar novas tarefas e reportar a equipe de administração.
+</div>
 
 <p align="center">
     <img src="assets/images/htop.png" alt="htop" width="1000">
 </p>
 
+<div class="texto-justificado" markdown="1">
 - Ao desenvolver ou executar tarefas no servidor, **evite o uso excessivo de threads e memória**, o que pode levar à sobrecarga do servidor e a problemas de desempenho.
 - O uso de threads será limitado a **16 núcleos por usuário**. Caso o uso ultrapasse esse limite, a tarefa poderá ser interrompida sem aviso prévio.
 - Casos excepcionais de uso acima dos limites estipulados poderão ser aceitos, porém por um período limitado de tempo. Para estes casos, é necessário solicitar autorização por e-mail à equipe de administração do servidor através do e-mail _lgbio.server@gmail.com_.
@@ -48,6 +51,8 @@ __:material-numeric-4-circle: Agradecimentos em trabalhos__
 - Ao publicar um artigo que utilizou o servidor, envie uma cópia do mesmo para a equipe de administração do servidor. Isso ajudará a controlar o uso do servidor e a demonstrar a importância do recurso para a pesquisa acadêmica.
 
 <br>
+
+</div>
 
 :material-chevron-double-right: [<u>Seguir para Primeiros Passos no Servidor</u>](index_primeiro_acesso.md)
 
