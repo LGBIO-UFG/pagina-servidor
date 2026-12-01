@@ -6,7 +6,9 @@ _Última atualização em: 30/11/2026, por Jomal Filho_
 
 ---
 
+<div class="texto-justificado" markdown="1">
 Este manual contém alguns comandos utilizados no terminal e dicas para auxiliá-lo na sua jornada durante o uso do Servidor. Sinta-se à vontade para nos enviar sugestões e dúvidas, para que possamos melhorar ainda mais a nossa comunicação.
+</div>
 
 ## __Navegação pelo Servidor: Introdução, dicas e principais comandos__
 
@@ -14,7 +16,9 @@ Não há interface visual no servidor, portanto, devemos digitar detalhadamente 
 
 **:material-arrow-right-circle: Ambiente**
 
+<div class="texto-justificado" markdown="1">
 O ambiente no servidor é composto por **pastas, arquivos e programas**. A interação com esses elementos é feita através da escrita de um comando seguido pela tecla “Enter” para a confirmação. 
+</div>
 
 <p align="center">
     <img src="assets/images/ambiente.png" alt="ambiente" width="500">
