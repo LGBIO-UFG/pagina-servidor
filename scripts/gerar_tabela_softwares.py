@@ -52,7 +52,7 @@ tabela_softwares = gerar_tabela(softwares_csv, eh_conda=False)
 tabela_conda = gerar_tabela(conda_csv, eh_conda=True)
 
 # Monta o arquivo Markdown completo
-conteudo = f"""# __Softwares__
+conteudo = f"""# __Lista de Programas__
 
 Nesta página estão listados os softwares atualmente disponíveis globalmente no servidor do LGBio.
 
@@ -60,12 +60,85 @@ Nesta página estão listados os softwares atualmente disponíveis globalmente n
 
     Caso necessite de um software que não esteja disponível nesta lista, solicite a instalação através do formulário disponível na página inicial.
 
+!!! abstract inline end "Mapa da Página"
+    [<u>Programas</u>](#programas)  
+    [<u>Ambientes Conda</u>](#conda)  
+    [<u>Acesso de Programas Pelo Navegador</u>](#navegador)  
+    [<u>Como buscar por um programa no servidor?</u>](#buscar)  
+
+<span id="programas"></span>
+
+**:material-arrow-right-circle: Programas**
+
 {tabela_softwares}
 
 <br>
 
-# __Ambientes Conda__
+<span id="conda"></span>
+
+**:material-arrow-right-circle: Ambientes Conda**
+
 {tabela_conda}
+
+<span id="navegador"></span>
+
+**:material-web: Acesso de programas pelo navegador:**
+
+- O **RStudio** pode ser acessado pelo navegador no endereço: [<u>lg.bio.br:8787</u>](http://lg.bio.br:8787/auth-sign-in?appUri=%2F){{ target="_blank" rel="noopener"}}
+- O **JupyterHub** pode ser acessado pelo navegador no endereço: [<u>lg.bio.br:4949</u>](http://lg.bio.br:4949/hub/login?next=%2Fhub%2F){{ target="_blank" rel="noopener"}} 
+- O **OpenPrimeR** pode ser acessado pelo navegador no endereço: [<u>lg.bio.br:3838</u>](http://lg.bio.br:3838/){{ target="_blank" rel="noopener"}}
+- O **Galaxy** pode ser acessado pelo navegador no endereço: [<u>lg.bio.br:4949/galaxy</u>](http://lg.bio.br:4949/hub/galaxy){{ target="_blank" rel="noopener"}}
+
+<br>
+
+<span id="buscar"></span>
+
+**:material-arrow-right-circle: Como buscar por um programa no servidor?**
+
+Para fazer isso, você pode utilizar os seguintes comandos:
+
+- *locate*: Caso o programa seja um executável e não algo instalado no servidor, você pode verificar sua localização usando o comando `locate`.
+
+```bash
+locate <nome_do_programa>
+```
+
+<p align="center">
+    <img src="assets/images/locate.png" alt="locate" width="700">
+</p>
+
+- *which*: O comando `which` irá retornar o caminho para o programa, se ele estiver instalado no servidor.
+
+```bash
+which <nome_do_programa>
+```
+
+<p align="center">
+    <img src="assets/images/which.png" alt="which" width="800">
+</p>
+
+- *type*: Funciona de maneira similar ao comando which.
+
+```bash
+type <nome_do_programa>
+```
+
+<p align="center">
+    <img src="assets/images/type.png" alt="type" width="800">
+</p>
+
+- *dpkg*:
+
+```bash
+dpkg -l | grep <nome_do_programa>
+```
+
+<p align="center">
+    <img src="assets/images/dpkg.png" alt="type" width="1000">
+</p>
+
+!!! note "Observação"
+    Também é incentivado que você verifique com outros usuários se o programa está instalado/baixado em algum diretório do servidor. Você também pode verificar se o programa não se encontra no caminho: */home/lgbio/programas/*
 
 <p align="right">
     <img src="assets/images/eecbio_menor.png" alt="INCT EECBio" width="150">
