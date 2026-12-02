@@ -12,7 +12,8 @@ _Última atualização em: 30/11/2026, por Jomal Filho_
     [<u>Principais comandos</u>](#comandos)  
     [<u>Exemplos de uso</u>](#exemplos)  
     [<u>Transferência de arquivos</u>](#transferencia)  
-    [<u>Mais material</u>](#mais)
+    [<u>Mais material</u>](#mais)  
+    [<u>Como notificar um erro?</u>](#erros)
 
 <div class="texto-justificado" markdown="1">
 Este manual contém alguns comandos utilizados no terminal e dicas para auxiliá-lo na sua jornada durante o uso do Servidor. Sinta-se à vontade para nos enviar sugestões e dúvidas, para que possamos melhorar ainda mais a nossa comunicação.
@@ -26,7 +27,7 @@ Não há interface visual no servidor, portanto, devemos digitar detalhadamente 
 
 <span id="ambiente"></span>
 
-**:material-arrow-right-circle: Ambiente**
+###**:material-arrow-right-circle: Ambiente**
 
 <div class="texto-justificado" markdown="1">
 O ambiente no servidor é composto por **pastas, arquivos e programas**. A interação com esses elementos é feita através da escrita de um comando, após o caracter `$`, seguido pela tecla “Enter” para a confirmação. 
@@ -44,7 +45,7 @@ O ambiente no servidor é composto por **pastas, arquivos e programas**. A inter
 
 <span id="dicas"></span>
 
-**:material-arrow-right-circle: Dicas**
+###**:material-arrow-right-circle: Dicas**
 
 Alguns sinais representam determinadas funcionalidades no ambiente do servidor:
 
@@ -62,7 +63,7 @@ Alguns sinais representam determinadas funcionalidades no ambiente do servidor:
 
 <span id="comandos"></span>
 
-**:material-arrow-right-circle: Principais comandos**
+###**:material-arrow-right-circle: Principais comandos**
 
 | **Comando** | **Função** |
 | :---: | --- |
@@ -85,7 +86,7 @@ Alguns sinais representam determinadas funcionalidades no ambiente do servidor:
 
 <span id="exemplos"></span>
 
-**:material-arrow-right-circle: Exemplos de uso**
+###**:material-arrow-right-circle: Exemplos de uso**
 
 ??? tip "ls"
     ```bash
@@ -286,7 +287,7 @@ Alguns sinais representam determinadas funcionalidades no ambiente do servidor:
 
 <span id="transferencia"></span>
 
-**:material-arrow-right-circle: Transferência de arquivos entre o seu computador e o servidor**
+###**:material-arrow-right-circle: Transferência de arquivos entre o seu computador e o servidor**
 
 !!! note "LEMBRE-SE"
     O servidor não foi feito para armazenar arquivos. Se você terminou de rodar as suas análises, transfira os arquivos intermediários para o seu computador ou HD externo e libere espaço para os outros usuários. E **JAMAIS** salve arquivos de uso pessoal no servidor.
@@ -377,13 +378,39 @@ scp C:/Users/Notbook/Desktop/test/test.tmp testtemp@lg.bio.br:/media/hd2/testtem
 
 <span id="mais"></span>
 
-**:material-arrow-right-circle: Mais material!!**
+###**:material-arrow-right-circle: Mais material!!**
 
 <div class="texto-justificado" markdown="1">
 
 Além de encontrar pela internet diversos outros comandos e dicas úteis para o dia a dia no terminal, nós também disponibilizamos um tutorial completo de Bash/Linux para Bioinformática através da página do [<u>Programa de Formação em Bioinformática (PRO-BIOINFO)</u>](https://lgbio-ufg.github.io/PRO-BIOINFO/cursos/index.html){ target="_blank" rel="noopener"}. Lá você também encontra outros cursos completos de Bioinformática. Aproveite!
 
 </div>
+
+<br>
+
+<span id="erros"></span>
+
+###**:material-bug: Como notificar um erro?**
+
+<div class="texto-justificado" markdown="1">
+
+:material-numeric-1-circle: Primeiro, verifique a linha de comando usada e as mensagens de erro que o próprio programa sinaliza  
+
+-  Incentivamos que o usuário verifique se a linha de comando utilizada está escrita corretamente. Para tal, você pode utilizar ferramentas de inteligência artificial tal como Bard, ChatGPT e Tinybio. 
+- Também verifique se o caminho dos arquivos estão corretamente localizados. É comum que os programas notifiquem esses casos como “File no found”.
+
+</div>
+
+<p align="center">
+    <img src="assets/images/erros.png" alt="erros" width="700">
+</p>
+
+:material-numeric-2-circle: Caso o erro persista, você pode entrar em contato conosco  
+Para isso, envie um e-mail para _**lgbio.server@gmail.com**_ com o assunto "Erro durante execução de programas".
+
+- No corpo do e-mail, forneça as seguintes informações: **Print do comando e da mensagem de erro, conforme o exemplo da imagem acima.**  
+
+E seja paciente, o problema pode demorar alguns dias para ser solucionado! :)
 
 <p align="right">
     <img src="assets/images/eecbio_menor.png" alt="INCT EECBio" width="150">

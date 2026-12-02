@@ -14,7 +14,7 @@ Nesta página estão listados os programas atualmente disponíveis globalmente n
 
 <span id="programas"></span>
 
-**:material-arrow-right-circle: Programas**
+###**:material-arrow-right-circle: Programas**
 
 | Programa | Versão | Descrição | Repositório |
 |----------|:------:|-----------|:-----------:|
@@ -97,11 +97,9 @@ Nesta página estão listados os programas atualmente disponíveis globalmente n
 | **Velvet** | 1.2.09 | Montador de genomas de novo projetado para leituras curtas de sequenciamento baseado em grafos de de Bruijn. | [:material-github: Link](https://github.com/dzerbino/velvet){ target="_blank" rel="noopener" } |
 | **Wise2 (GeneWise)** | 2.4.1-21 | Pacote de software Wise2 para alinhamento inteligente de biosequências (ex: comparar proteína com genoma via GeneWise). | [:material-github: Link](https://www.ebi.ac.uk/~birney/wise2/){ target="_blank" rel="noopener" } |
 
-<br>
-
 <span id="conda"></span>
 
-**:material-arrow-right-circle: Ambientes Conda**
+###**:material-arrow-right-circle: Ambientes Conda**
 
 | Ambiente | Versão | Descrição | Repositório |
 |----------|:------:|-----------|:-----------:|
@@ -159,7 +157,7 @@ Nesta página estão listados os programas atualmente disponíveis globalmente n
 
 <span id="navegador"></span>
 
-**:material-web: Acesso de programas pelo navegador:**
+###**:material-web: Acesso de programas pelo navegador:**
 
 - O **RStudio** pode ser acessado pelo navegador no endereço: [<u>lg.bio.br:8787</u>](http://lg.bio.br:8787/auth-sign-in?appUri=%2F){ target="_blank" rel="noopener"}
 - O **JupyterHub** pode ser acessado pelo navegador no endereço: [<u>lg.bio.br:4949</u>](http://lg.bio.br:4949/hub/login?next=%2Fhub%2F){ target="_blank" rel="noopener"} 
@@ -170,7 +168,7 @@ Nesta página estão listados os programas atualmente disponíveis globalmente n
 
 <span id="buscar"></span>
 
-**:material-arrow-right-circle: Como buscar por um programa no servidor?**
+###**:material-arrow-right-circle: Como buscar por um programa no servidor?**
 
 Para fazer isso, você pode utilizar os seguintes comandos:
 
